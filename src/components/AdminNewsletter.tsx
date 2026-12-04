@@ -6,7 +6,7 @@ type NewsletterDraft = {
   featureDescription: string; ctaLabel: string; ctaUrl: string;
 };
 type NewsletterRecord = { id: string; updatedAt: string; sentAt?: string; campaignId?: number; draft: NewsletterDraft };
-const base = 'https://anekatours.vercel.app';
+const base = 'https://aneka-tours.co.id';
 const initialDraft: NewsletterDraft = {
   campaignName: 'Island Notes — East Java', subject: 'A different side of East Java',
   preheader: 'A closer look at East Java, with a four-day sample journey from Surabaya to Bali.',

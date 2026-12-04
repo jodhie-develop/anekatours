@@ -98,9 +98,9 @@ function AppContent() {
     const description = (program
       ? `${program.days ? `${program.days}-day` : 'Indonesia'} journey from ${program.start} to ${program.finish}, tailored by Aneka Kartika Tours for travel trade partners.`
       : attraction?.metaDescription ?? destinationRegion?.metaDescription ?? descriptions[clean] ?? 'Aneka Kartika Tours & Travel, your local destination management partner in Indonesia since 1979.');
-    const canonical = `https://www.aneka-tours.co.id${clean === '/' ? '/' : clean}`;
+    const canonical = `https://aneka-tours.co.id${clean === '/' ? '/' : clean}`;
     const socialImage = attraction ? attraction.heroImage?.src : destinationRegion?.heroImage?.src ?? socialImages[clean] ?? socialImages['/programs'];
-    const image = socialImage ? `https://www.aneka-tours.co.id${socialImage}` : '';
+    const image = socialImage ? `https://aneka-tours.co.id${socialImage}` : '';
     setMeta('meta[name="description"]', 'content', description);
     setMeta('meta[property="og:title"]', 'content', pageTitle);
     setMeta('meta[property="og:description"]', 'content', description);

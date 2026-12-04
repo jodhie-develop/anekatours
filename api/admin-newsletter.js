@@ -46,7 +46,7 @@ function esc(value) {
   return String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 }
 function newsletterHtml(draft) {
-  const base = process.env.NEWSLETTER_PUBLIC_BASE_URL || 'https://anekatours.vercel.app';
+  const base = process.env.NEWSLETTER_PUBLIC_BASE_URL || 'https://aneka-tours.co.id';
   const image = draft.image.startsWith('/') ? `${base}${draft.image}` : draft.image;
   const link = draft.ctaUrl.startsWith('/') ? `${base}${draft.ctaUrl}` : draft.ctaUrl;
   const paragraphs = draft.storyBody.split(/\n{2,}/).map((paragraph) => `<p style="margin:0 0 12px;color:#455071;font-size:15px;line-height:1.75;">${esc(paragraph.trim()).replace(/\n/g, '<br>')}</p>`).join('');

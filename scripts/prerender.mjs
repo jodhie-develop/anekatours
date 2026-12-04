@@ -4,7 +4,7 @@ import React from 'react';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-const origin = 'https://www.aneka-tours.co.id';
+const origin = 'https://aneka-tours.co.id';
 const descriptions = {
   '/': 'Indonesia destination management for tour operators and travel agents. Build seamless group journeys with Aneka Kartika Tours, established in 1979.',
   '/destinations': 'Explore Indonesia with a local DMC, from Java, Bali and Lombok to Komodo, Sumatra, Moluccas and West Papua. Plan distinctive journeys with Aneka Kartika Tours.',

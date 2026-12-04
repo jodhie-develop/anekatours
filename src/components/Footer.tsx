@@ -37,7 +37,7 @@ export default function Footer() {
                 <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">Aneka Kartika Tours and Travel Services</a>
               ) : 'Aneka Kartika Tours and Travel Services'}</p>
               <p>Instagram: <a href="https://www.instagram.com/AnekaKartikaTours" target="_blank" rel="noopener noreferrer">AnekaKartikaTours</a></p>
-              <p>URL: <a href="https://www.aneka-tours.co.id" target="_blank" rel="noopener noreferrer">https://www.aneka-tours.co.id</a></p>
+              <p>URL: <a href="https://aneka-tours.co.id" target="_blank" rel="noopener noreferrer">https://aneka-tours.co.id</a></p>
             </div>
             <div className="footer__wonderful-logo">
               <img src="/images/logo/wonderfulindonesia.png" alt="Wonderful Indonesia" loading="lazy" />
