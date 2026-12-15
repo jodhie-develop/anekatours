@@ -1923,7 +1923,9 @@ p {
 .footer__brand {
   display: inline-flex;
   margin-bottom: 8px;
+  padding: 6px 10px;
   border-radius: 8px;
+  background: #fff;
   text-decoration: none;
 }
 

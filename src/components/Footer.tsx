@@ -8,10 +8,10 @@ export default function Footer() {
         <div className="footer__inner">
           <Link to="/" className="footer__brand" aria-label={`${company.brandName} — home`}>
             <img
-              src="/images/logo-aneka-kartika-white.png"
+              src="/images/logo-aneka-kartika.png"
               alt={`${company.brandName} tours & travel service`}
-              width={1077}
-              height={180}
+              width={898}
+              height={150}
               loading="lazy"
               decoding="async"
             />
