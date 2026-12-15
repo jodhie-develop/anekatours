@@ -1321,6 +1321,40 @@ p {
   line-height: 1.8;
 }
 
+.program-detail-page__share {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #4f567b;
+  font-size: 14px;
+}
+
+.program-detail-page__share a {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  padding: 0 15px;
+  border: 1px solid rgba(16, 29, 99, .2);
+  border-radius: 999px;
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.program-detail-page__share a:hover,
+.program-detail-page__share a:focus-visible {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--white);
+}
+
+.program-detail-page__share a:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
 .program-detail-page__supporting {
   width: 100%;
   display: grid;

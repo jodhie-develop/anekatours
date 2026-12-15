@@ -112,6 +112,11 @@ export function ProgramDetailPage() {
 
   if (!program) return <NotFoundPage />;
 
+  const shareUrl = `https://aneka-tours.co.id/programs/${program.slug}`;
+  const shareTitle = `${program.title} | Aneka Kartika Tours & Travel`;
+  const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+  const whatsappShareUrl = `https://wa.me/?text=${encodeURIComponent(`${shareTitle} ${shareUrl}`)}`;
+
   return (
     <>
       <PageHero
@@ -144,6 +149,11 @@ export function ProgramDetailPage() {
           <Link to={`/contact?program=${encodeURIComponent(program.title)}`} className="btn btn--primary">
             Enquire about this program
           </Link>
+          <div className="program-detail-page__share">
+            <span>Share this program</span>
+            <a href={facebookShareUrl} target="_blank" rel="noopener noreferrer" aria-label={`Share ${program.title} on Facebook`}>Facebook</a>
+            <a href={whatsappShareUrl} target="_blank" rel="noopener noreferrer" aria-label={`Share ${program.title} on WhatsApp`}>WhatsApp</a>
+          </div>
         </div>
       </section>
     </>
