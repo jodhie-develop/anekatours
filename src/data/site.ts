@@ -116,6 +116,10 @@ export const services = [
     title: 'Special Interest',
     text: 'Journeys shaped around a shared passion, with local experiences and practical coordination tailored to each group’s interests.',
   },
+  {
+    title: 'Shore Excursion',
+    text: 'Well-coordinated experiences for cruise guests, with port transfers, local guides and thoughtfully paced itineraries planned around each port call.',
+  },
 ];
 
 export type Program = {
