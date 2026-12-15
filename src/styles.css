@@ -2950,6 +2950,41 @@ p {
 }
 
 @media (max-width: 768px) {
+  .program-card {
+    aspect-ratio: 4 / 4.6;
+    min-height: 340px;
+  }
+
+  .program-card__content {
+    right: 18px;
+    bottom: 20px;
+    left: 18px;
+    gap: 12px;
+  }
+
+  .program-card__title {
+    font-size: clamp(21px, 5.5vw, 26px);
+    line-height: 1.16;
+  }
+
+  .program-card__duration {
+    top: 14px;
+    right: 14px;
+    padding: 6px 10px;
+    font-size: 10px;
+  }
+
+  .program-tags--light .program-tag {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+
+  .program-card__route {
+    gap: 7px;
+    padding-top: 11px;
+    font-size: 12px;
+  }
+
   .destination-detail { padding-top: 2.5rem; }
   .destination-detail__section { margin-bottom: 2.75rem; }
   .destination-highlight-grid,
