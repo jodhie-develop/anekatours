@@ -93,7 +93,7 @@ export const destinations: Destination[] = [
   { name: 'West Papua', slug: 'west-papua', image: '' },
 ];
 
-export const programServiceTypes = ['FIT-Individual', 'Groups', 'MICE & Incentive', 'Students & Educational Tours'];
+export const programServiceTypes = ['FIT-Individual', 'Groups', 'MICE & Incentive', 'Students & Educational Tours', 'Special Interest', 'Shore Excursion'];
 
 export const services = [
   {

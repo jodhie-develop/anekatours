@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import Reveal from './Reveal';
-import { Link } from '../router';
+import { Link, useLocation } from '../router';
 import { company, destinations as siteDestinations, hero, heroPhotos, intro, services, pages } from '../data/site';
 import { useCms } from '../data/CmsProvider';
 import { baliRegion, destinationPagesWithoutContent, javaRegion } from '../data/destinations';
@@ -250,8 +250,8 @@ export function Services({ asPage = false }: { asPage?: boolean }) {
             <article key={s.title} className="service">
               <h3 className="h2">{s.title}</h3>
               <p>{s.text}</p>
-              <Link to={asPage ? `/contact?group=${encodeURIComponent(s.title)}` : '/services'} className="link">
-                Explore services
+              <Link to={`/programs?service=${encodeURIComponent(s.title)}`} className="link">
+                Explore programs
               </Link>
             </article>
           ))}
@@ -338,12 +338,19 @@ export function Programs({ showHeading = true }: { withFilter?: boolean; showHea
 
 export function ProgramShowcase() {
   const { programs } = useCms();
+  const { search } = useLocation();
+  const selectedService = new URLSearchParams(search).get('service')?.trim() ?? '';
+  const visiblePrograms = selectedService
+    ? programs.filter((program) => program.serviceTypes.includes(selectedService))
+    : programs;
   return (
     <section className="section container program-list-section">
       <p className="eyebrow">Sample programs</p>
-      <h1 className="h2">Choose a journey to begin with.</h1>
-      <div className="program-card-grid">
-        {programs.map((program) => (
+      <h1 className="h2">{selectedService ? `${selectedService} journeys` : 'Choose a journey to begin with.'}</h1>
+      {selectedService && <p className="lead">Sample programs tagged for {selectedService}.</p>}
+      {selectedService && <Link to="/programs" className="link">View all sample programs</Link>}
+      {visiblePrograms.length ? <div className="program-card-grid">
+        {visiblePrograms.map((program) => (
           <Link className={`program-card ${program.image ? '' : 'program-card--no-image'}`} key={program.slug} to={`/programs/${program.slug}`}>
             {program.image && <img src={program.image} alt={`${program.title}: ${program.start} to ${program.finish}`} loading="lazy" />}
             <span className="program-card__shade" />
@@ -360,7 +367,7 @@ export function ProgramShowcase() {
             <span className="program-card__open">View program <span aria-hidden="true">↗</span></span>
           </Link>
         ))}
-      </div>
+      </div> : <p className="empty">We are preparing sample programs for this service. <Link to={`/contact?group=${encodeURIComponent(selectedService)}`} className="link">Tell us what your clients need</Link>.</p>}
     </section>
   );
 }
