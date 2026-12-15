@@ -132,7 +132,6 @@ try {
       html = html.replace('</head>', `  ${schemas.map((schema) => `<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>`).join('\n  ')}\n  </head>`);
     }
     if (route === '/') {
-      // TODO: Add the verified Facebook profile URL to sameAs when supplied by the client.
       const jsonLd = {
         '@context': 'https://schema.org', '@type': 'TravelAgency', name: 'Aneka Kartika Tours & Travel', foundingDate: '1979',
         address: { '@type': 'PostalAddress', streetAddress: 'Jl. Manyar Kertoarjo V-50', addressLocality: 'Surabaya', postalCode: '60285', addressRegion: 'East Java', addressCountry: 'ID' },

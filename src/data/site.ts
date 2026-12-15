@@ -1,8 +1,7 @@
 // All website content lives here. Edit text, images and contact details in this file.
 // TODO: Keep unverified client-facing information out of public pages until confirmed.
 
-// TODO: Menunggu URL profil Facebook resmi dari klien; when supplied, update the JSON-LD SHA-256 source in vercel.json too.
-export const FACEBOOK_URL = '';
+export const FACEBOOK_URL = 'https://www.facebook.com/AnekaKartika';
 
 export const company = {
   name: 'aneka kartika tours & travel',
